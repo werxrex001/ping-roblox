@@ -1,0 +1,27 @@
+#ping-panel {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  width: 260px;
+  background: #1a1a1a;
+  color: #eee;
+  border-radius: 8px;
+  padding: 12px;
+  font-family: monospace;
+  font-size: 13px;
+  z-index: 99999;
+  max-height: 400px;
+  overflow-y: auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+#ping-panel h3 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #00d4aa;
+}
+.server-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  border-bottom: 1px solid #333;
+}
